@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdminGrid — Panel Administrativo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="logo">⚡</span>
+        <h2>AdminGrid</h2>
+      </div>
+      <nav class="menu">
+        <button class="menu-item active" data-section="Resumen">📊 Resumen</button>
+        <button class="menu-item" data-section="Usuarios">👥 Usuarios</button>
+        <button class="menu-item" data-section="Ventas">💳 Ventas</button>
+        <button class="menu-item" data-section="Reportes">📈 Reportes</button>
+      </nav>
+      <div class="sidebar-footer">
+        <p>Héctor E. Aguilar</p>
+        <span>Frontend Admin UI</span>
+      </div>
+    </aside>
+
+    <header class="topbar">
+      <h1 id="page-title">Resumen General</h1>
+      <div class="topbar-actions">
+        <input type="search" id="search-input" placeholder="Filtrar órdenes o clientes..." />
+        <button id="theme-toggle" class="btn-outline" title="Cambiar tema">🌓 Tema</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="kpi-grid">
+        <article class="kpi-card">
+          <span class="kpi-label">Ingresos Mensuales</span>
+          <strong class="kpi-value">$24,580</strong>
+          <span class="kpi-badge positive">+12.4% vs mes anterior</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Usuarios Activos</span>
+          <strong class="kpi-value">1,420</strong>
+          <span class="kpi-badge positive">+8.1% nuevos registros</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Órdenes Completadas</span>
+          <strong class="kpi-value">384</strong>
+          <span class="kpi-badge neutral">98.2% tasa de éxito</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Tickets Pendientes</span>
+          <strong class="kpi-value">14</strong>
+          <span class="kpi-badge warning">Tiempo resp: 1.8h</span>
+        </article>
+      </section>
+
+      <section class="table-section">
+        <div class="section-header">
+          <h2>Actividad Reciente</h2>
+          <span id="row-count" class="count-pill">5 registros</span>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Cliente</th>
+                <th>Servicio</th>
+                <th>Monto</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody id="orders-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
