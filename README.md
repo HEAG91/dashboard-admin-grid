@@ -4,7 +4,8 @@ Panel administrativo moderno, interactivo y 100% responsivo desarrollado con **H
 
 **[🔗 Ver Demo en Vivo](https://heag91.github.io/dashboard-admin-grid/)**
 ## 📸 Vista previa
-<img width="1920" height="1080" alt="Captura de pantalla (843)" src="https://github.com/user-attachments/assets/38df55cc-8aed-4200-b28a-51efed8db164" />
+<img width="1917" height="911" alt="Captura de pantalla (842)" src="https://github.com/user-attachments/assets/5220d0a9-c655-4627-a5fd-13118782e062" />
+
 ---
 
 ## ✨ Funcionalidades principales
