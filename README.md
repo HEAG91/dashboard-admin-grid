@@ -2,9 +2,9 @@
 
 Panel administrativo moderno, interactivo y 100% responsivo desarrollado con **HTML5 semántico**, **CSS3 (Grid y Flexbox)** y **JavaScript (ES6+)**, enfocado en la organización visual de métricas, navegación dinámica y experiencia de usuario.
 
-🔗 **[Ver Demo en Vivo](https://github.io)**
-
-
+**[🔗 Ver Demo en Vivo](https://heag91.github.io/dashboard-admin-grid/)**
+## 📸 Vista previa
+<img width="1920" height="1080" alt="Captura de pantalla (843)" src="https://github.com/user-attachments/assets/38df55cc-8aed-4200-b28a-51efed8db164" />
 ---
 
 ## ✨ Funcionalidades principales
